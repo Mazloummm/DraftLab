@@ -311,6 +311,7 @@ The project emphasizes modular architecture, reusable components, strategic eval
 ## Author
 
 **Amr Ibrahim**
+**Amr Nasr**
 
 ## Disclaimer
 
